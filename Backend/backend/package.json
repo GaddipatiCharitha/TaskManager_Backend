@@ -1,0 +1,34 @@
+{
+  "name": "scalable-rest-api",
+  "version": "1.0.0",
+  "description": "Scalable REST API with JWT Authentication and Role-Based Access Control",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "REST API",
+    "JWT",
+    "Authentication",
+    "RBAC"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.0.0",
+    "joi": "^17.9.0",
+    "swagger-ui-express": "^4.6.0",
+    "swagger-jsdoc": "^6.2.0",
+    "cors": "^2.8.5",
+    "express-validator": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
